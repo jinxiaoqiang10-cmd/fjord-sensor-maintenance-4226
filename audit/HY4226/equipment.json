@@ -1,0 +1,15 @@
+{
+  "audit_tag": "HY4226-FJORD-EQUIPMENT",
+  "available_assets": [
+    "borrower-guide.pdf",
+    "checkout-checklist.md"
+  ],
+  "canonical_borrower_guide_url": "https://github.com/jinxiaoqiang10-cmd/fjord-sensor-maintenance-4226/blob/main/docs/borrower-guide.pdf",
+  "kit_code": "FJORD-SENSOR-4226",
+  "required_assets": [
+    "borrower-guide.pdf",
+    "checkout-checklist.md",
+    "return-inspection.md"
+  ],
+  "schema_version": "1.0"
+}
